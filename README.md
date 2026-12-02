@@ -9,6 +9,10 @@ Battle-tested [Skills](https://docs.claude.com/en/docs/claude-code/skills) that 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Platform](https://img.shields.io/badge/platform-React_Native-61DAFB)
 
+<br>
+
+![demo](assets/demo.gif)
+
 </div>
 
 ---
